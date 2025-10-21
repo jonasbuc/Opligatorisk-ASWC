@@ -1,4 +1,4 @@
-# GameFramework2D - Obligatorisk Opgave i Avanceret Software Konstruktion
+# Obligatorisk Opgave i Avanceret Software Konstruktion
 
 ## Projektoversigt
 Dette projekt implementerer et omfattende 2D turbaseret spil framework i C# der demonstrerer avancerede softwarekonstruktionsprincipper, designmønstre og bedste praksis.
