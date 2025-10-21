@@ -44,82 +44,82 @@
         </member>
         <member name="T:GameFramework2D.Core.Configuration.GameConfiguration">
             <summary>
-            Represents the game configuration loaded from XML
+            Repræsenterer spil konfigurationen indlæst fra XML
             </summary>
         </member>
         <member name="P:GameFramework2D.Core.Configuration.GameConfiguration.World">
             <summary>
-            World configuration
+            Verdens konfiguration
             </summary>
         </member>
         <member name="P:GameFramework2D.Core.Configuration.GameConfiguration.GameLevel">
             <summary>
-            Game level configuration
+            Spil niveau konfiguration
             </summary>
         </member>
         <member name="P:GameFramework2D.Core.Configuration.GameConfiguration.Logging">
             <summary>
-            Logging configuration
+            Logging konfiguration
             </summary>
         </member>
         <member name="T:GameFramework2D.Core.Configuration.WorldConfig">
             <summary>
-            World configuration settings
+            Verdens konfigurationsindstillinger
             </summary>
         </member>
         <member name="P:GameFramework2D.Core.Configuration.WorldConfig.MaxX">
             <summary>
-            Maximum X coordinate of the world
+            Maksimum X koordinat for verdenen
             </summary>
         </member>
         <member name="P:GameFramework2D.Core.Configuration.WorldConfig.MaxY">
             <summary>
-            Maximum Y coordinate of the world
+            Maksimum Y koordinat for verdenen
             </summary>
         </member>
         <member name="T:GameFramework2D.Core.Configuration.LoggingConfig">
             <summary>
-            Logging configuration settings
+            Logging konfigurationsindstillinger
             </summary>
         </member>
         <member name="P:GameFramework2D.Core.Configuration.LoggingConfig.Enabled">
             <summary>
-            Whether logging is enabled
+            Om logging er aktiveret
             </summary>
         </member>
         <member name="P:GameFramework2D.Core.Configuration.LoggingConfig.LogLevel">
             <summary>
-            Minimum log level
+            Minimum log niveau
             </summary>
         </member>
         <member name="P:GameFramework2D.Core.Configuration.LoggingConfig.LogToFile">
             <summary>
-            Whether to log to file
+            Om der skal logges til fil
             </summary>
         </member>
         <member name="P:GameFramework2D.Core.Configuration.LoggingConfig.LogFilePath">
             <summary>
-            Log file path
+            Log fil sti
             </summary>
         </member>
         <member name="T:GameFramework2D.Core.Configuration.GameLevel">
             <summary>
-            Game difficulty levels
+            Spil sværhedsgrader
             </summary>
         </member>
         <member name="F:GameFramework2D.Core.Configuration.GameLevel.Beginner">
             <summary>
-            Beginner level
+            Begynder niveau
             </summary>
         </member>
         <member name="F:GameFramework2D.Core.Configuration.GameLevel.Normal">
             <summary>
-            Normal level
+            Normal niveau
             </summary>
         </member>
         <member name="F:GameFramework2D.Core.Configuration.GameLevel.Expert">
             <summary>
-            Expert level
+            Ekspert niveau
             </summary>
         </member>
         <member name="T:GameFramework2D.Core.Interfaces.IAttackable">
@@ -277,28 +277,28 @@
         </member>
         <member name="T:GameFramework2D.Core.Logging.MyLogger">
             <summary>
-            Singleton logger class with TraceListener support (Singleton Pattern)
-            Provides flexible logging capabilities for the game framework
+            Singleton logger klasse med TraceListener support (Singleton Pattern)
+            Giver fleksible logging muligheder til spil framework'et
             </summary>
         </member>
         <member name="P:GameFramework2D.Core.Logging.MyLogger.Instance">
             <summary>
-            Gets the singleton instance of the logger
+            Henter singleton instansen af loggeren
             </summary>
         </member>
         <member name="P:GameFramework2D.Core.Logging.MyLogger.MinLogLevel">
             <summary>
-            Gets or sets the minimum log level
+            Henter eller sætter minimum log niveau
             </summary>
         </member>
         <member name="P:GameFramework2D.Core.Logging.MyLogger.IsEnabled">
             <summary>
-            Gets or sets whether logging is enabled
+            Henter eller sætter om logging er aktiveret
             </summary>
         </member>
         <member name="M:GameFramework2D.Core.Logging.MyLogger.#ctor">
             <summary>
-            Prevents external instantiation (Singleton Pattern)
+            Forhindrer ekstern instantiering (Singleton Pattern)
             </summary>
         </member>
         <member name="M:GameFramework2D.Core.Logging.MyLogger.AddTraceListener(System.Diagnostics.TraceListener)">
@@ -472,38 +472,38 @@
         </member>
         <member name="T:GameFramework2D.Core.Models.Creature">
             <summary>
-            Abstract base class for all creatures in the game world (Template Pattern)
-            Implements Observer pattern for hit notifications
+            Abstrakt basisklasse for alle skabninger i spilverdenen (Template Pattern)
+            Implementerer Observer mønster for træffe notifikationer
             </summary>
         </member>
         <member name="P:GameFramework2D.Core.Models.Creature.X">
             <summary>
-            Gets or sets the X coordinate position
+            Henter eller sætter X koordinat positionen
             </summary>
         </member>
         <member name="P:GameFramework2D.Core.Models.Creature.Y">
             <summary>
-            Gets or sets the Y coordinate position
+            Henter eller sætter Y koordinat positionen
             </summary>
         </member>
         <member name="P:GameFramework2D.Core.Models.Creature.Name">
             <summary>
-            Gets the creature's name
+            Henter skabningens navn
             </summary>
         </member>
         <member name="P:GameFramework2D.Core.Models.Creature.HitPoints">
             <summary>
-            Gets or sets the current hit points
+            Henter eller sætter nuværende livspunkter
             </summary>
         </member>
         <member name="P:GameFramework2D.Core.Models.Creature.MaxHitPoints">
             <summary>
-            Gets the maximum hit points
+            Henter maksimum livspunkter
             </summary>
         </member>
         <member name="P:GameFramework2D.Core.Models.Creature.IsDead">
             <summary>
-            Gets a value indicating whether the creature is dead
+            Henter en værdi der indikerer om skabningen er død
             </summary>
         </member>
         <member name="P:GameFramework2D.Core.Models.Creature.AttackItems">
@@ -975,41 +975,41 @@
         </member>
         <member name="T:GameFramework2D.Core.Models.World">
             <summary>
-            Represents the game world containing creatures and objects
-            Implements Observer pattern to monitor creature events
+            Repræsenterer spilverdenen der indeholder skabninger og objekter
+            Implementerer Observer mønster til at overvåge skabnings events
             </summary>
         </member>
         <member name="P:GameFramework2D.Core.Models.World.MaxX">
             <summary>
-            Maximum X coordinate of the world
+            Maksimum X koordinat for verdenen
             </summary>
         </member>
         <member name="P:GameFramework2D.Core.Models.World.MaxY">
             <summary>
-            Maximum Y coordinate of the world
+            Maksimum Y koordinat for verdenen
             </summary>
         </member>
         <member name="P:GameFramework2D.Core.Models.World.Creatures">
             <summary>
-            Gets the list of creatures in the world
+            Henter listen af skabninger i verdenen
             </summary>
         </member>
         <member name="P:GameFramework2D.Core.Models.World.WorldObjects">
             <summary>
-            Gets the list of world objects
+            Henter listen af verdensobjekter
             </summary>
         </member>
         <member name="P:GameFramework2D.Core.Models.World.LivingCreatureCount">
             <summary>
-            Gets the number of living creatures
+            Henter antallet af levende skabninger
             </summary>
         </member>
         <member name="M:GameFramework2D.Core.Models.World.#ctor(System.Int32,System.Int32)">
             <summary>
-            Initializes a new instance of the World class
+            Initialiserer en ny instans af World klassen
             </summary>
-            <param name="maxX">Maximum X coordinate</param>
-            <param name="maxY">Maximum Y coordinate</param>
+            <param name="maxX">Maksimum X koordinat</param>
+            <param name="maxY">Maksimum Y koordinat</param>
         </member>
         <member name="M:GameFramework2D.Core.Models.World.AddCreature(GameFramework2D.Core.Interfaces.ICreature)">
             <summary>

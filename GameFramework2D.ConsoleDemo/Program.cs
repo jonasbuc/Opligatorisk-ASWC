@@ -8,74 +8,74 @@ using System.Diagnostics;
 namespace GameFramework2D.ConsoleDemo
 {
     /// <summary>
-    /// Console application demonstrating the GameFramework2D library
+    /// Konsol applikation der demonstrerer GameFramework2D biblioteket
     /// </summary>
     class Program
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("=== GameFramework2D Console Demo ===");
+            Console.WriteLine("=== GameFramework2D Konsol Demo ===");
             Console.WriteLine();
 
             try
             {
-                // Initialize logging
+                // Initialiser logging
                 SetupLogging();
                 
-                // Load configuration
+                // Indlæs konfiguration
                 var config = LoadConfiguration();
                 
-                // Create and demonstrate the game world
+                // Opret og demonstrer spilverdenen
                 DemonstrateFramework(config);
             }
             catch (Exception ex)
             {
-                Console.WriteLine($"Error: {ex.Message}");
-                MyLogger.Instance.LogException(ex, "Demo application error");
+                Console.WriteLine($"Fejl: {ex.Message}");
+                MyLogger.Instance.LogException(ex, "Demo applikations fejl");
             }
             
-            Console.WriteLine("\nPress any key to exit...");
+            Console.WriteLine("\nTryk på en vilkårlig tast for at afslutte...");
             Console.ReadKey();
         }
         
         /// <summary>
-        /// Sets up logging with console and file output
+        /// Sætter logging op med konsol og fil output
         /// </summary>
         static void SetupLogging()
         {
-            Console.WriteLine("Setting up logging...");
+            Console.WriteLine("Sætter logging op...");
             
             var logger = MyLogger.Instance;
             logger.MinLogLevel = LogLevel.Debug;
             
-            // Add file logging
+            // Tilføj fil logging
             logger.AddTraceListener(new FileTraceListener("demo.log"));
             
-            logger.LogInfo("Demo application started", "Demo");
-            Console.WriteLine("Logging configured - check demo.log for detailed logs");
+            logger.LogInfo("Demo applikation startet", "Demo");
+            Console.WriteLine("Logging konfigureret - check demo.log for detaljerede logs");
         }
         
         /// <summary>
-        /// Loads configuration from XML
+        /// Indlæser konfiguration fra XML
         /// </summary>
-        /// <returns>Game configuration</returns>
+        /// <returns>Spil konfiguration</returns>
         static GameConfiguration LoadConfiguration()
         {
-            Console.WriteLine("\nLoading configuration...");
+            Console.WriteLine("\nIndlæser konfiguration...");
             
             var configService = new ConfigurationService("demo-config.xml");
             var config = configService.LoadConfiguration();
             
-            Console.WriteLine($"World size: {config.World.MaxX}x{config.World.MaxY}");
-            Console.WriteLine($"Game level: {config.GameLevel}");
+            Console.WriteLine($"Verdens størrelse: {config.World.MaxX}x{config.World.MaxY}");
+            Console.WriteLine($"Spil niveau: {config.GameLevel}");
             
             return config;
         }
         
         /// <summary>
-        /// Demonstrates the framework functionality
+        /// Demonstrerer framework funktionaliteten
         /// </summary>
-        /// <param name="config">Game configuration</param>
+        /// <param name="config">Spil konfiguration</param>
         static void DemonstrateFramework(GameConfiguration config)
         {
             Console.WriteLine("\n=== Creating Game World ===");

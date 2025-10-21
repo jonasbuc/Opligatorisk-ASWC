@@ -12,11 +12,11 @@ using System.Reflection;
 
 [assembly: System.Reflection.AssemblyCompanyAttribute("ASWC")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
-[assembly: System.Reflection.AssemblyDescriptionAttribute(("A flexible 2D turn-based game framework for C# applications. Supports creatures, " +
-    "combat, items, and various design patterns including Observer, Strategy, Decorat" +
-    "or, Composite, and Factory patterns."))]
+[assembly: System.Reflection.AssemblyDescriptionAttribute(("Et fleksibelt 2D turbaseret spil framework til C# applikationer. Understøtter ska" +
+    "bninger, kamp, genstande og forskellige designmønstre inklusive Observer, Strate" +
+    "gy, Decorator, Composite og Factory mønstre."))]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f4abf697d4e5cb2fcc57e7b6df21fd18a86632c2")]
 [assembly: System.Reflection.AssemblyProductAttribute("GameFramework2D.Core")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GameFramework2D.Core")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

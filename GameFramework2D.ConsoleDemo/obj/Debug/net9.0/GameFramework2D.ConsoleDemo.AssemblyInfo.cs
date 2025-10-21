@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GameFramework2D.ConsoleDemo")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f4abf697d4e5cb2fcc57e7b6df21fd18a86632c2")]
 [assembly: System.Reflection.AssemblyProductAttribute("GameFramework2D.ConsoleDemo")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GameFramework2D.ConsoleDemo")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

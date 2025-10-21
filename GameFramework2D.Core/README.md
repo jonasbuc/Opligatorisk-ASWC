@@ -1,68 +1,68 @@
 # GameFramework2D.Core
 
-A flexible and extensible 2D turn-based game framework for C# applications, implementing multiple design patterns and best practices from advanced software construction.
+Et fleksibelt og udvidbart 2D turbaseret spil framework til C# applikationer, der implementerer flere designmønstre og bedste praksis fra avanceret softwarekonstruktion.
 
-## Features
+## Funktioner
 
-### Core Components
-- **World**: 2D game world with configurable dimensions
-- **Creatures**: Flexible creature system with different types (Warrior, Archer, Mage, etc.)
-- **Items**: Attack and defense items with durability and effects
-- **Combat System**: Turn-based combat with strategy-based calculations
+### Kernekompomenter
+- **Verden**: 2D spilverden med konfigurerbare dimensioner
+- **Skabninger**: Fleksibelt skabningssystem med forskellige typer (Kriger, Bueskytte, Magiker, osv.)
+- **Genstande**: Angreb- og forsvarsgenstande med holdbarhed og effekter
+- **Kampystem**: Turbaseret kamp med strategibaserede beregninger
 
-### Design Patterns Implemented
-- **Singleton Pattern**: Logger system with flexible TraceListener support
-- **Template Pattern**: Creature base class with customizable attack behavior
-- **Observer Pattern**: Creature event notifications for hits and deaths
-- **Strategy Pattern**: Configurable attack strategies (Melee, Ranged, Magic)
-- **Decorator Pattern**: Enhanced defense items with magical/reinforced properties
-- **Composite Pattern**: Combined defense items for complex armor sets
-- **Factory Pattern**: Object creation for different item qualities and creature types
+### Implementerede Designmønstre
+- **Singleton Mønster**: Logger system med fleksibel TraceListener support
+- **Template Mønster**: Skabning basisklasse med tilpasselige angrebsadfærd
+- **Observer Mønster**: Skabning event notifikationer for træfere og dødsfald
+- **Strategy Mønster**: Konfigurerbare angrebsstrategier (Nærkamp, Fjernkamp, Magi)
+- **Decorator Mønster**: Forbedrede forsvarsgenstande med magiske/forstærkede egenskaber
+- **Composite Mønster**: Kombinerede forsvarsgenstande til komplekse rustningssæt
+- **Factory Mønster**: Objektoprettelse til forskellige genstandskvaliteter og skabningstyper
 
-### Advanced Features
-- **XML Configuration**: Load game settings from XML files
-- **Flexible Logging**: Singleton logger with multiple TraceListener support
-- **Operator Overloading**: Position calculations with mathematical operators
-- **SOLID Principles**: Clean architecture following all 5 SOLID principles
+### Avancerede Funktioner
+- **XML Konfiguration**: Indlæs spilindstillinger fra XML filer
+- **Fleksibel Logging**: Singleton logger med flere TraceListener support
+- **Operator Overloading**: Positionsberegninger med matematiske operatorer
+- **SOLID Principper**: Ren arkitektur der følger alle 5 SOLID principper
 
-## Quick Start
+## Hurtig Start
 
 ```csharp
 using GameFramework2D.Core.Configuration;
 using GameFramework2D.Core.Models;
 using GameFramework2D.Core.Patterns;
 
-// Load configuration
+// Indlæs konfiguration
 var configService = new ConfigurationService();
 var config = configService.LoadConfiguration();
 
-// Create world
+// Opret verden
 var world = new World(config.World.MaxX, config.World.MaxY);
 
-// Create creatures using factory
+// Opret skabninger med factory
 var factory = new BasicGameObjectFactory();
 var warrior = factory.CreateCreature("warrior", "Sir Lancelot", 5, 5);
 var archer = factory.CreateCreature("archer", "Robin Hood", 10, 10);
 
-// Add to world
+// Tilføj til verden
 world.AddCreature(warrior);
 world.AddCreature(archer);
 
-// Create and equip items
+// Opret og udstyr genstande
 var sword = factory.CreateAttackItem("sword", 5, 6);
 var shield = factory.CreateDefenseItem("shield", 5, 7);
 
 warrior.Loot(sword);
 warrior.Loot(shield);
 
-// Combat
+// Kamp
 int damage = warrior.Attack(archer);
-Console.WriteLine($"Warrior dealt {damage} damage to archer");
+Console.WriteLine($"Kriger gjorde {damage} skade på bueskytte");
 ```
 
-## Configuration
+## Konfiguration
 
-Create a `gameconfig.xml` file:
+Opret en `gameconfig.xml` fil:
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -86,48 +86,48 @@ Create a `gameconfig.xml` file:
 ```csharp
 using GameFramework2D.Core.Logging;
 
-// Get logger instance (Singleton)
+// Hent logger instans (Singleton)
 var logger = MyLogger.Instance;
 
-// Add file logging
+// Tilføj fil logging
 logger.AddTraceListener(new FileTraceListener("game.log"));
 
-// Log messages
-logger.LogInfo("Game started", "Game");
-logger.LogWarning("Low health warning", "Combat");
-logger.LogError("Critical error occurred", "System");
+// Log beskeder
+logger.LogInfo("Spil startet", "Game");
+logger.LogWarning("Lav sundhed advarsel", "Combat");
+logger.LogError("Kritisk fejl opstod", "System");
 ```
 
-## Design Patterns Examples
+## Designmønster Eksempler
 
-### Strategy Pattern
+### Strategy Mønster
 ```csharp
 var warrior = new Warrior("Conan", 0, 0);
-warrior.AttackStrategy = new MeleeAttackStrategy(); // Close combat bonus
-// or
-warrior.AttackStrategy = new RangedAttackStrategy(); // Ranged combat
+warrior.AttackStrategy = new MeleeAttackStrategy(); // Nærkamps bonus
+// eller
+warrior.AttackStrategy = new RangedAttackStrategy(); // Fjernkamp
 ```
 
-### Decorator Pattern
+### Decorator Mønster
 ```csharp
-var baseArmor = new DefenceItem("Chain Mail", 0, 0, 5, "armor");
+var baseArmor = new DefenceItem("Kæde Rustning", 0, 0, 5, "armor");
 var enchantedArmor = new EnchantedDefenceDecorator(baseArmor, 3);
 var reinforcedArmor = new ReinforcedDefenceDecorator(enchantedArmor, 1.5);
 ```
 
-### Composite Pattern
+### Composite Mønster
 ```csharp
-var fullPlate = new CompositeDefenceItem("Full Plate Set", 0, 0);
-fullPlate.AddComponent(new DefenceItem("Helmet", 0, 0, 3, "helmet"));
-fullPlate.AddComponent(new DefenceItem("Chestplate", 0, 0, 8, "armor"));
-fullPlate.AddComponent(new DefenceItem("Boots", 0, 0, 2, "boots"));
+var fullPlate = new CompositeDefenceItem("Fuldt Plade Sæt", 0, 0);
+fullPlate.AddComponent(new DefenceItem("Hjelm", 0, 0, 3, "helmet"));
+fullPlate.AddComponent(new DefenceItem("Brystplade", 0, 0, 8, "armor"));
+fullPlate.AddComponent(new DefenceItem("Støvler", 0, 0, 2, "boots"));
 ```
 
-## Requirements
-- .NET 9.0 or later
+## Krav
+- .NET 9.0 eller senere
 
-## License
-MIT License
+## Licens
+MIT Licens
 
-## Contributing
-This framework was developed as part of an Advanced Software Construction course assignment, demonstrating modern C# development practices and design patterns.
+## Bidrag
+Dette framework blev udviklet som del af en Avanceret Softwarekonstruktion kursusopgave, der demonstrerer moderne C# udviklingspraksis og designmønstre.

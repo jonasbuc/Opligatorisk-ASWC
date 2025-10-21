@@ -3,8 +3,8 @@ using System.Diagnostics;
 namespace GameFramework2D.Core.Logging
 {
     /// <summary>
-    /// Singleton logger class with TraceListener support (Singleton Pattern)
-    /// Provides flexible logging capabilities for the game framework
+    /// Singleton logger klasse med TraceListener support (Singleton Pattern)
+    /// Giver fleksible logging muligheder til spil framework'et
     /// </summary>
     public sealed class MyLogger
     {
@@ -13,26 +13,26 @@ namespace GameFramework2D.Core.Logging
         private readonly object _lock = new();
         
         /// <summary>
-        /// Gets the singleton instance of the logger
+        /// Henter singleton instansen af loggeren
         /// </summary>
         public static MyLogger Instance => _instance.Value;
         
         /// <summary>
-        /// Gets or sets the minimum log level
+        /// Henter eller sætter minimum log niveau
         /// </summary>
         public LogLevel MinLogLevel { get; set; } = LogLevel.Info;
         
         /// <summary>
-        /// Gets or sets whether logging is enabled
+        /// Henter eller sætter om logging er aktiveret
         /// </summary>
         public bool IsEnabled { get; set; } = true;
         
         /// <summary>
-        /// Prevents external instantiation (Singleton Pattern)
+        /// Forhindrer ekstern instantiering (Singleton Pattern)
         /// </summary>
         private MyLogger()
         {
-            // Add default console listener
+            // Tilføj standard konsol listener
             AddTraceListener(new ConsoleTraceListener());
         }
         

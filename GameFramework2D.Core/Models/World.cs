@@ -4,8 +4,8 @@ using GameFramework2D.Core.Logging;
 namespace GameFramework2D.Core.Models
 {
     /// <summary>
-    /// Represents the game world containing creatures and objects
-    /// Implements Observer pattern to monitor creature events
+    /// Repræsenterer spilverdenen der indeholder skabninger og objekter
+    /// Implementerer Observer mønster til at overvåge skabnings events
     /// </summary>
     public class World : ICreatureObserver
     {
@@ -14,41 +14,41 @@ namespace GameFramework2D.Core.Models
         private readonly MyLogger _logger = MyLogger.Instance;
         
         /// <summary>
-        /// Maximum X coordinate of the world
+        /// Maksimum X koordinat for verdenen
         /// </summary>
         public int MaxX { get; private set; }
         
         /// <summary>
-        /// Maximum Y coordinate of the world
+        /// Maksimum Y koordinat for verdenen
         /// </summary>
         public int MaxY { get; private set; }
         
         /// <summary>
-        /// Gets the list of creatures in the world
+        /// Henter listen af skabninger i verdenen
         /// </summary>
         public IReadOnlyList<ICreature> Creatures => _creatures.AsReadOnly();
         
         /// <summary>
-        /// Gets the list of world objects
+        /// Henter listen af verdensobjekter
         /// </summary>
         public IReadOnlyList<WorldObject> WorldObjects => _worldObjects.AsReadOnly();
         
         /// <summary>
-        /// Gets the number of living creatures
+        /// Henter antallet af levende skabninger
         /// </summary>
         public int LivingCreatureCount => _creatures.Count(c => !c.IsDead);
         
         /// <summary>
-        /// Initializes a new instance of the World class
+        /// Initialiserer en ny instans af World klassen
         /// </summary>
-        /// <param name="maxX">Maximum X coordinate</param>
-        /// <param name="maxY">Maximum Y coordinate</param>
+        /// <param name="maxX">Maksimum X koordinat</param>
+        /// <param name="maxY">Maksimum Y koordinat</param>
         public World(int maxX, int maxY)
         {
             MaxX = Math.Max(1, maxX);
             MaxY = Math.Max(1, maxY);
             
-            _logger.LogInfo($"World created with dimensions {MaxX}x{MaxY}", "World");
+            _logger.LogInfo($"Verden oprettet med dimensioner {MaxX}x{MaxY}", "World");
         }
         
         /// <summary>

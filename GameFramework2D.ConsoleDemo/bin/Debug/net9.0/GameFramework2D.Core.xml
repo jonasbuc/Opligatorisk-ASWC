@@ -1,0 +1,1495 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>GameFramework2D.Core</name>
+    </assembly>
+    <members>
+        <member name="T:GameFramework2D.Core.Configuration.ConfigurationService">
+            <summary>
+            Service for loading and saving game configuration from/to XML files
+            </summary>
+        </member>
+        <member name="M:GameFramework2D.Core.Configuration.ConfigurationService.#ctor(System.String)">
+            <summary>
+            Initializes a new instance of the ConfigurationService class
+            </summary>
+            <param name="defaultConfigPath">Default path for configuration file</param>
+        </member>
+        <member name="M:GameFramework2D.Core.Configuration.ConfigurationService.LoadConfiguration(System.String)">
+            <summary>
+            Loads configuration from XML file
+            </summary>
+            <param name="configPath">Path to configuration file (optional)</param>
+            <returns>Game configuration</returns>
+        </member>
+        <member name="M:GameFramework2D.Core.Configuration.ConfigurationService.SaveConfiguration(GameFramework2D.Core.Configuration.GameConfiguration,System.String)">
+            <summary>
+            Saves configuration to XML file
+            </summary>
+            <param name="configuration">Configuration to save</param>
+            <param name="configPath">Path to save configuration file (optional)</param>
+        </member>
+        <member name="M:GameFramework2D.Core.Configuration.ConfigurationService.CreateDefaultConfiguration">
+            <summary>
+            Creates a default configuration
+            </summary>
+            <returns>Default game configuration</returns>
+        </member>
+        <member name="M:GameFramework2D.Core.Configuration.ConfigurationService.ValidateConfiguration(GameFramework2D.Core.Configuration.GameConfiguration)">
+            <summary>
+            Validates configuration settings
+            </summary>
+            <param name="configuration">Configuration to validate</param>
+            <returns>True if configuration is valid</returns>
+        </member>
+        <member name="T:GameFramework2D.Core.Configuration.GameConfiguration">
+            <summary>
+            Repræsenterer spil konfigurationen indlæst fra XML
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Configuration.GameConfiguration.World">
+            <summary>
+            Verdens konfiguration
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Configuration.GameConfiguration.GameLevel">
+            <summary>
+            Spil niveau konfiguration
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Configuration.GameConfiguration.Logging">
+            <summary>
+            Logging konfiguration
+            </summary>
+        </member>
+        <member name="T:GameFramework2D.Core.Configuration.WorldConfig">
+            <summary>
+            Verdens konfigurationsindstillinger
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Configuration.WorldConfig.MaxX">
+            <summary>
+            Maksimum X koordinat for verdenen
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Configuration.WorldConfig.MaxY">
+            <summary>
+            Maksimum Y koordinat for verdenen
+            </summary>
+        </member>
+        <member name="T:GameFramework2D.Core.Configuration.LoggingConfig">
+            <summary>
+            Logging konfigurationsindstillinger
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Configuration.LoggingConfig.Enabled">
+            <summary>
+            Om logging er aktiveret
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Configuration.LoggingConfig.LogLevel">
+            <summary>
+            Minimum log niveau
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Configuration.LoggingConfig.LogToFile">
+            <summary>
+            Om der skal logges til fil
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Configuration.LoggingConfig.LogFilePath">
+            <summary>
+            Log fil sti
+            </summary>
+        </member>
+        <member name="T:GameFramework2D.Core.Configuration.GameLevel">
+            <summary>
+            Spil sværhedsgrader
+            </summary>
+        </member>
+        <member name="F:GameFramework2D.Core.Configuration.GameLevel.Beginner">
+            <summary>
+            Begynder niveau
+            </summary>
+        </member>
+        <member name="F:GameFramework2D.Core.Configuration.GameLevel.Normal">
+            <summary>
+            Normal niveau
+            </summary>
+        </member>
+        <member name="F:GameFramework2D.Core.Configuration.GameLevel.Expert">
+            <summary>
+            Ekspert niveau
+            </summary>
+        </member>
+        <member name="T:GameFramework2D.Core.Interfaces.IAttackable">
+            <summary>
+            Interface for objects that can perform attacks
+            </summary>
+        </member>
+        <member name="M:GameFramework2D.Core.Interfaces.IAttackable.Attack(GameFramework2D.Core.Interfaces.ICreature)">
+            <summary>
+            Performs an attack on a target creature
+            </summary>
+            <param name="target">The target creature to attack</param>
+            <returns>The amount of damage dealt</returns>
+        </member>
+        <member name="P:GameFramework2D.Core.Interfaces.IAttackable.AttackPower">
+            <summary>
+            Gets the total attack power
+            </summary>
+        </member>
+        <member name="T:GameFramework2D.Core.Interfaces.ICreature">
+            <summary>
+            Interface for creatures in the game world
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Interfaces.ICreature.X">
+            <summary>
+            Gets or sets the X coordinate position
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Interfaces.ICreature.Y">
+            <summary>
+            Gets or sets the Y coordinate position
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Interfaces.ICreature.Name">
+            <summary>
+            Gets the creature's name
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Interfaces.ICreature.AttackItems">
+            <summary>
+            Gets the list of attack items
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Interfaces.ICreature.DefenceItems">
+            <summary>
+            Gets the list of defence items
+            </summary>
+        </member>
+        <member name="M:GameFramework2D.Core.Interfaces.ICreature.Loot(GameFramework2D.Core.Interfaces.ILootable)">
+            <summary>
+            Loots an object from the world
+            </summary>
+            <param name="lootable">The object to loot</param>
+        </member>
+        <member name="M:GameFramework2D.Core.Interfaces.ICreature.MoveTo(System.Int32,System.Int32)">
+            <summary>
+            Moves to a new position
+            </summary>
+            <param name="newX">New X coordinate</param>
+            <param name="newY">New Y coordinate</param>
+        </member>
+        <member name="T:GameFramework2D.Core.Interfaces.ICreatureObserver">
+            <summary>
+            Interface for observing creature events
+            </summary>
+        </member>
+        <member name="M:GameFramework2D.Core.Interfaces.ICreatureObserver.OnCreatureHit(GameFramework2D.Core.Interfaces.ICreature,System.Int32)">
+            <summary>
+            Called when a creature is hit
+            </summary>
+            <param name="creature">The creature that was hit</param>
+            <param name="damage">The damage taken</param>
+        </member>
+        <member name="M:GameFramework2D.Core.Interfaces.ICreatureObserver.OnCreatureDeath(GameFramework2D.Core.Interfaces.ICreature)">
+            <summary>
+            Called when a creature dies
+            </summary>
+            <param name="creature">The creature that died</param>
+        </member>
+        <member name="T:GameFramework2D.Core.Interfaces.IHittable">
+            <summary>
+            Interface for objects that can be hit and take damage
+            </summary>
+        </member>
+        <member name="M:GameFramework2D.Core.Interfaces.IHittable.ReceiveHit(System.Int32)">
+            <summary>
+            Receives damage from an attack
+            </summary>
+            <param name="damage">The amount of damage to receive</param>
+        </member>
+        <member name="P:GameFramework2D.Core.Interfaces.IHittable.HitPoints">
+            <summary>
+            Gets or sets the current hit points
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Interfaces.IHittable.IsDead">
+            <summary>
+            Gets a value indicating whether the object is dead
+            </summary>
+        </member>
+        <member name="T:GameFramework2D.Core.Interfaces.ILootable">
+            <summary>
+            Interface for objects that can be looted
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Interfaces.ILootable.IsRemovable">
+            <summary>
+            Gets a value indicating whether the object can be removed when looted
+            </summary>
+        </member>
+        <member name="M:GameFramework2D.Core.Interfaces.ILootable.Loot">
+            <summary>
+            Performs the loot action
+            </summary>
+        </member>
+        <member name="T:GameFramework2D.Core.Logging.FileTraceListener">
+            <summary>
+            Custom file trace listener for logging to files
+            </summary>
+        </member>
+        <member name="M:GameFramework2D.Core.Logging.FileTraceListener.#ctor(System.String)">
+            <summary>
+            Initializes a new instance of the FileTraceListener class
+            </summary>
+            <param name="filePath">Path to the log file</param>
+        </member>
+        <member name="M:GameFramework2D.Core.Logging.FileTraceListener.Write(System.String)">
+            <summary>
+            Writes a message to the log file
+            </summary>
+            <param name="message">Message to write</param>
+        </member>
+        <member name="M:GameFramework2D.Core.Logging.FileTraceListener.WriteLine(System.String)">
+            <summary>
+            Writes a line to the log file
+            </summary>
+            <param name="message">Message to write</param>
+        </member>
+        <member name="M:GameFramework2D.Core.Logging.FileTraceListener.Flush">
+            <summary>
+            Flushes the listener (no-op for file writing)
+            </summary>
+        </member>
+        <member name="M:GameFramework2D.Core.Logging.FileTraceListener.Close">
+            <summary>
+            Closes the listener
+            </summary>
+        </member>
+        <member name="M:GameFramework2D.Core.Logging.FileTraceListener.Dispose(System.Boolean)">
+            <summary>
+            Disposes the listener
+            </summary>
+            <param name="disposing">True if disposing</param>
+        </member>
+        <member name="T:GameFramework2D.Core.Logging.MyLogger">
+            <summary>
+            Singleton logger klasse med TraceListener support (Singleton Pattern)
+            Giver fleksible logging muligheder til spil framework'et
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Logging.MyLogger.Instance">
+            <summary>
+            Henter singleton instansen af loggeren
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Logging.MyLogger.MinLogLevel">
+            <summary>
+            Henter eller sætter minimum log niveau
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Logging.MyLogger.IsEnabled">
+            <summary>
+            Henter eller sætter om logging er aktiveret
+            </summary>
+        </member>
+        <member name="M:GameFramework2D.Core.Logging.MyLogger.#ctor">
+            <summary>
+            Forhindrer ekstern instantiering (Singleton Pattern)
+            </summary>
+        </member>
+        <member name="M:GameFramework2D.Core.Logging.MyLogger.AddTraceListener(System.Diagnostics.TraceListener)">
+            <summary>
+            Adds a trace listener to the logger
+            </summary>
+            <param name="listener">Trace listener to add</param>
+        </member>
+        <member name="M:GameFramework2D.Core.Logging.MyLogger.RemoveTraceListener(System.Diagnostics.TraceListener)">
+            <summary>
+            Removes a trace listener from the logger
+            </summary>
+            <param name="listener">Trace listener to remove</param>
+            <returns>True if listener was removed</returns>
+        </member>
+        <member name="M:GameFramework2D.Core.Logging.MyLogger.ClearTraceListeners">
+            <summary>
+            Removes all trace listeners
+            </summary>
+        </member>
+        <member name="M:GameFramework2D.Core.Logging.MyLogger.LogDebug(System.String,System.String)">
+            <summary>
+            Logs a debug message
+            </summary>
+            <param name="message">Message to log</param>
+            <param name="category">Optional category</param>
+        </member>
+        <member name="M:GameFramework2D.Core.Logging.MyLogger.LogInfo(System.String,System.String)">
+            <summary>
+            Logs an info message
+            </summary>
+            <param name="message">Message to log</param>
+            <param name="category">Optional category</param>
+        </member>
+        <member name="M:GameFramework2D.Core.Logging.MyLogger.LogWarning(System.String,System.String)">
+            <summary>
+            Logs a warning message
+            </summary>
+            <param name="message">Message to log</param>
+            <param name="category">Optional category</param>
+        </member>
+        <member name="M:GameFramework2D.Core.Logging.MyLogger.LogError(System.String,System.String)">
+            <summary>
+            Logs an error message
+            </summary>
+            <param name="message">Message to log</param>
+            <param name="category">Optional category</param>
+        </member>
+        <member name="M:GameFramework2D.Core.Logging.MyLogger.LogException(System.Exception,System.String,System.String)">
+            <summary>
+            Logs an exception
+            </summary>
+            <param name="exception">Exception to log</param>
+            <param name="message">Additional message</param>
+            <param name="category">Optional category</param>
+        </member>
+        <member name="M:GameFramework2D.Core.Logging.MyLogger.Log(GameFramework2D.Core.Logging.LogLevel,System.String,System.String)">
+            <summary>
+            Logs a message with specified log level
+            </summary>
+            <param name="level">Log level</param>
+            <param name="message">Message to log</param>
+            <param name="category">Optional category</param>
+        </member>
+        <member name="M:GameFramework2D.Core.Logging.MyLogger.FormatMessage(GameFramework2D.Core.Logging.LogLevel,System.String,System.String)">
+            <summary>
+            Formats a log message with timestamp and level
+            </summary>
+            <param name="level">Log level</param>
+            <param name="message">Message to format</param>
+            <param name="category">Optional category</param>
+            <returns>Formatted message</returns>
+        </member>
+        <member name="M:GameFramework2D.Core.Logging.MyLogger.Flush">
+            <summary>
+            Flushes all trace listeners
+            </summary>
+        </member>
+        <member name="M:GameFramework2D.Core.Logging.MyLogger.Dispose">
+            <summary>
+            Disposes the logger and cleans up resources
+            </summary>
+        </member>
+        <member name="T:GameFramework2D.Core.Logging.LogLevel">
+            <summary>
+            Log levels for the logger
+            </summary>
+        </member>
+        <member name="F:GameFramework2D.Core.Logging.LogLevel.Debug">
+            <summary>
+            Debug level logging
+            </summary>
+        </member>
+        <member name="F:GameFramework2D.Core.Logging.LogLevel.Info">
+            <summary>
+            Information level logging
+            </summary>
+        </member>
+        <member name="F:GameFramework2D.Core.Logging.LogLevel.Warning">
+            <summary>
+            Warning level logging
+            </summary>
+        </member>
+        <member name="F:GameFramework2D.Core.Logging.LogLevel.Error">
+            <summary>
+            Error level logging
+            </summary>
+        </member>
+        <member name="T:GameFramework2D.Core.Models.AttackItem">
+            <summary>
+            Represents an attack item (weapon) that can be used by creatures
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Models.AttackItem.AttackPower">
+            <summary>
+            Attack power of the item
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Models.AttackItem.Range">
+            <summary>
+            Range of the attack item
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Models.AttackItem.Durability">
+            <summary>
+            Durability of the item (how many uses before it breaks)
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Models.AttackItem.CurrentDurability">
+            <summary>
+            Current durability remaining
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Models.AttackItem.IsBroken">
+            <summary>
+            Gets a value indicating whether the item is broken
+            </summary>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.AttackItem.#ctor(System.String,System.Int32,System.Int32,System.Int32,System.Int32,System.Int32)">
+            <summary>
+            Initializes a new instance of the AttackItem class
+            </summary>
+            <param name="name">Name of the attack item</param>
+            <param name="x">X coordinate</param>
+            <param name="y">Y coordinate</param>
+            <param name="attackPower">Attack power</param>
+            <param name="range">Attack range</param>
+            <param name="durability">Item durability</param>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.AttackItem.Use">
+            <summary>
+            Uses the attack item, reducing its durability
+            </summary>
+            <returns>The effective attack power, or 0 if broken</returns>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.AttackItem.Repair">
+            <summary>
+            Repairs the item to full durability
+            </summary>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.AttackItem.Clone">
+            <summary>
+            Creates a copy of this attack item
+            </summary>
+            <returns>A new AttackItem with the same properties</returns>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.AttackItem.Loot">
+            <summary>
+            Performs the loot action (ILootable implementation)
+            </summary>
+        </member>
+        <member name="T:GameFramework2D.Core.Models.Creature">
+            <summary>
+            Abstrakt basisklasse for alle skabninger i spilverdenen (Template Pattern)
+            Implementerer Observer mønster for træffe notifikationer
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Models.Creature.X">
+            <summary>
+            Henter eller sætter X koordinat positionen
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Models.Creature.Y">
+            <summary>
+            Henter eller sætter Y koordinat positionen
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Models.Creature.Name">
+            <summary>
+            Henter skabningens navn
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Models.Creature.HitPoints">
+            <summary>
+            Henter eller sætter nuværende livspunkter
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Models.Creature.MaxHitPoints">
+            <summary>
+            Henter maksimum livspunkter
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Models.Creature.IsDead">
+            <summary>
+            Henter en værdi der indikerer om skabningen er død
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Models.Creature.AttackItems">
+            <summary>
+            Gets the list of attack items
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Models.Creature.DefenceItems">
+            <summary>
+            Gets the list of defence items
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Models.Creature.AttackPower">
+            <summary>
+            Gets the total attack power from all attack items
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Models.Creature.BaseAttackPower">
+            <summary>
+            Gets the base attack power without items
+            </summary>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.Creature.#ctor(System.String,System.Int32,System.Int32,System.Int32)">
+            <summary>
+            Initializes a new instance of the Creature class
+            </summary>
+            <param name="name">Name of the creature</param>
+            <param name="x">X coordinate</param>
+            <param name="y">Y coordinate</param>
+            <param name="hitPoints">Initial hit points</param>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.Creature.Attack(GameFramework2D.Core.Interfaces.ICreature)">
+            <summary>
+            Template method for attacking (Template Pattern)
+            </summary>
+            <param name="target">The target to attack</param>
+            <returns>Damage dealt</returns>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.Creature.CanAttack(GameFramework2D.Core.Interfaces.ICreature)">
+            <summary>
+            Checks if this creature can attack the target (Template Pattern step)
+            </summary>
+            <param name="target">Target to check</param>
+            <returns>True if attack is possible</returns>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.Creature.CalculateDamage(GameFramework2D.Core.Interfaces.ICreature)">
+            <summary>
+            Calculates the damage to deal (Template Pattern step)
+            </summary>
+            <param name="target">Target creature</param>
+            <returns>Damage amount</returns>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.Creature.ExecuteAttack(GameFramework2D.Core.Interfaces.ICreature,System.Int32)">
+            <summary>
+            Executes the actual attack (Template Pattern step)
+            </summary>
+            <param name="target">Target creature</param>
+            <param name="damage">Damage to deal</param>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.Creature.OnAttackComplete(GameFramework2D.Core.Interfaces.ICreature,System.Int32)">
+            <summary>
+            Called after attack is complete (Template Pattern step)
+            </summary>
+            <param name="target">Target creature</param>
+            <param name="damage">Damage dealt</param>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.Creature.ReceiveHit(System.Int32)">
+            <summary>
+            Receives damage from an attack
+            </summary>
+            <param name="damage">Amount of damage to receive</param>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.Creature.CalculateDefense(System.Int32)">
+            <summary>
+            Calculates total defense against incoming damage
+            </summary>
+            <param name="incomingDamage">The incoming damage</param>
+            <returns>Total defense value</returns>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.Creature.Loot(GameFramework2D.Core.Interfaces.ILootable)">
+            <summary>
+            Loots an object from the world
+            </summary>
+            <param name="lootable">The object to loot</param>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.Creature.MoveTo(System.Int32,System.Int32)">
+            <summary>
+            Moves the creature to a new position
+            </summary>
+            <param name="newX">New X coordinate</param>
+            <param name="newY">New Y coordinate</param>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.Creature.AddObserver(GameFramework2D.Core.Interfaces.ICreatureObserver)">
+            <summary>
+            Adds an observer to receive notifications
+            </summary>
+            <param name="observer">Observer to add</param>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.Creature.RemoveObserver(GameFramework2D.Core.Interfaces.ICreatureObserver)">
+            <summary>
+            Removes an observer
+            </summary>
+            <param name="observer">Observer to remove</param>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.Creature.NotifyHit(System.Int32)">
+            <summary>
+            Notifies observers when creature is hit
+            </summary>
+            <param name="damage">Damage taken</param>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.Creature.NotifyDeath">
+            <summary>
+            Notifies observers when creature dies
+            </summary>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.Creature.ToString">
+            <summary>
+            Returns string representation of the creature
+            </summary>
+            <returns>String representation</returns>
+        </member>
+        <member name="T:GameFramework2D.Core.Models.Warrior">
+            <summary>
+            Warrior creature - strong melee fighter
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Models.Warrior.AttackStrategy">
+            <summary>
+            Attack strategy for this warrior
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Models.Warrior.BaseAttackPower">
+            <summary>
+            Gets the base attack power for warriors
+            </summary>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.Warrior.#ctor(System.String,System.Int32,System.Int32)">
+            <summary>
+            Initializes a new instance of the Warrior class
+            </summary>
+            <param name="name">Name of the warrior</param>
+            <param name="x">X coordinate</param>
+            <param name="y">Y coordinate</param>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.Warrior.CalculateDamage(GameFramework2D.Core.Interfaces.ICreature)">
+            <summary>
+            Calculates damage using strategy pattern
+            </summary>
+            <param name="target">Target creature</param>
+            <returns>Damage amount</returns>
+        </member>
+        <member name="T:GameFramework2D.Core.Models.Archer">
+            <summary>
+            Archer creature - ranged fighter
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Models.Archer.AttackStrategy">
+            <summary>
+            Attack strategy for this archer
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Models.Archer.BaseAttackPower">
+            <summary>
+            Gets the base attack power for archers
+            </summary>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.Archer.#ctor(System.String,System.Int32,System.Int32)">
+            <summary>
+            Initializes a new instance of the Archer class
+            </summary>
+            <param name="name">Name of the archer</param>
+            <param name="x">X coordinate</param>
+            <param name="y">Y coordinate</param>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.Archer.CalculateDamage(GameFramework2D.Core.Interfaces.ICreature)">
+            <summary>
+            Calculates damage using strategy pattern
+            </summary>
+            <param name="target">Target creature</param>
+            <returns>Damage amount</returns>
+        </member>
+        <member name="T:GameFramework2D.Core.Models.Mage">
+            <summary>
+            Mage creature - magical fighter
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Models.Mage.AttackStrategy">
+            <summary>
+            Attack strategy for this mage
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Models.Mage.ManaPoints">
+            <summary>
+            Mana points for casting spells
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Models.Mage.MaxManaPoints">
+            <summary>
+            Maximum mana points
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Models.Mage.BaseAttackPower">
+            <summary>
+            Gets the base attack power for mages
+            </summary>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.Mage.#ctor(System.String,System.Int32,System.Int32)">
+            <summary>
+            Initializes a new instance of the Mage class
+            </summary>
+            <param name="name">Name of the mage</param>
+            <param name="x">X coordinate</param>
+            <param name="y">Y coordinate</param>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.Mage.CalculateDamage(GameFramework2D.Core.Interfaces.ICreature)">
+            <summary>
+            Calculates damage using strategy pattern and mana
+            </summary>
+            <param name="target">Target creature</param>
+            <returns>Damage amount</returns>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.Mage.ExecuteAttack(GameFramework2D.Core.Interfaces.ICreature,System.Int32)">
+            <summary>
+            Executes attack and consumes mana
+            </summary>
+            <param name="target">Target creature</param>
+            <param name="damage">Damage to deal</param>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.Mage.RestoreMana(System.Int32)">
+            <summary>
+            Restores mana points
+            </summary>
+            <param name="amount">Amount to restore</param>
+        </member>
+        <member name="T:GameFramework2D.Core.Models.EliteWarrior">
+            <summary>
+            Elite warrior with enhanced abilities
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Models.EliteWarrior.BaseAttackPower">
+            <summary>
+            Gets the enhanced base attack power
+            </summary>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.EliteWarrior.#ctor(System.String,System.Int32,System.Int32)">
+            <summary>
+            Initializes a new instance of the EliteWarrior class
+            </summary>
+            <param name="name">Name of the elite warrior</param>
+            <param name="x">X coordinate</param>
+            <param name="y">Y coordinate</param>
+        </member>
+        <member name="T:GameFramework2D.Core.Models.RangerMaster">
+            <summary>
+            Ranger master with enhanced archery skills
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Models.RangerMaster.BaseAttackPower">
+            <summary>
+            Gets the enhanced base attack power
+            </summary>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.RangerMaster.#ctor(System.String,System.Int32,System.Int32)">
+            <summary>
+            Initializes a new instance of the RangerMaster class
+            </summary>
+            <param name="name">Name of the ranger master</param>
+            <param name="x">X coordinate</param>
+            <param name="y">Y coordinate</param>
+        </member>
+        <member name="T:GameFramework2D.Core.Models.Archmage">
+            <summary>
+            Archmage with powerful magic abilities
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Models.Archmage.BaseAttackPower">
+            <summary>
+            Gets the enhanced base attack power
+            </summary>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.Archmage.#ctor(System.String,System.Int32,System.Int32)">
+            <summary>
+            Initializes a new instance of the Archmage class
+            </summary>
+            <param name="name">Name of the archmage</param>
+            <param name="x">X coordinate</param>
+            <param name="y">Y coordinate</param>
+        </member>
+        <member name="T:GameFramework2D.Core.Models.Dragon">
+            <summary>
+            Dragon - powerful magical creature
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Models.Dragon.BreathRange">
+            <summary>
+            Fire breath range
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Models.Dragon.BaseAttackPower">
+            <summary>
+            Gets the base attack power for dragons
+            </summary>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.Dragon.#ctor(System.String,System.Int32,System.Int32)">
+            <summary>
+            Initializes a new instance of the Dragon class
+            </summary>
+            <param name="name">Name of the dragon</param>
+            <param name="x">X coordinate</param>
+            <param name="y">Y coordinate</param>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.Dragon.CanAttack(GameFramework2D.Core.Interfaces.ICreature)">
+            <summary>
+            Checks if dragon can attack (has longer range)
+            </summary>
+            <param name="target">Target to check</param>
+            <returns>True if target is in range</returns>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.Dragon.CalculateDamage(GameFramework2D.Core.Interfaces.ICreature)">
+            <summary>
+            Dragon fire breath attack
+            </summary>
+            <param name="target">Target creature</param>
+            <returns>Damage amount</returns>
+        </member>
+        <member name="T:GameFramework2D.Core.Models.DefenceItem">
+            <summary>
+            Represents a defense item (armor) that can protect creatures
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Models.DefenceItem.DefensePower">
+            <summary>
+            Defense power of the item (damage reduction)
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Models.DefenceItem.Durability">
+            <summary>
+            Durability of the item
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Models.DefenceItem.CurrentDurability">
+            <summary>
+            Current durability remaining
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Models.DefenceItem.DefenseType">
+            <summary>
+            Type of defense item (helmet, armor, boots, etc.)
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Models.DefenceItem.IsBroken">
+            <summary>
+            Gets a value indicating whether the item is broken
+            </summary>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.DefenceItem.#ctor(System.String,System.Int32,System.Int32,System.Int32,System.String,System.Int32)">
+            <summary>
+            Initializes a new instance of the DefenceItem class
+            </summary>
+            <param name="name">Name of the defense item</param>
+            <param name="x">X coordinate</param>
+            <param name="y">Y coordinate</param>
+            <param name="defensePower">Defense power</param>
+            <param name="defenseType">Type of defense</param>
+            <param name="durability">Item durability</param>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.DefenceItem.Defend(System.Int32)">
+            <summary>
+            Calculates damage reduction when defending against an attack
+            </summary>
+            <param name="incomingDamage">The incoming damage amount</param>
+            <returns>The amount of damage to reduce</returns>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.DefenceItem.Repair">
+            <summary>
+            Repairs the item to full durability
+            </summary>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.DefenceItem.Clone">
+            <summary>
+            Creates a copy of this defense item
+            </summary>
+            <returns>A new DefenceItem with the same properties</returns>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.DefenceItem.Loot">
+            <summary>
+            Performs the loot action (ILootable implementation)
+            </summary>
+        </member>
+        <member name="T:GameFramework2D.Core.Models.Position">
+            <summary>
+            Represents a position in 2D space with operator overloading support
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Models.Position.X">
+            <summary>
+            X coordinate
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Models.Position.Y">
+            <summary>
+            Y coordinate
+            </summary>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.Position.#ctor(System.Int32,System.Int32)">
+            <summary>
+            Initializes a new instance of the Position struct
+            </summary>
+            <param name="x">X coordinate</param>
+            <param name="y">Y coordinate</param>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.Position.op_Addition(GameFramework2D.Core.Models.Position,GameFramework2D.Core.Models.Position)">
+            <summary>
+            Adds two positions together
+            </summary>
+            <param name="left">First position</param>
+            <param name="right">Second position</param>
+            <returns>Sum of the two positions</returns>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.Position.op_Subtraction(GameFramework2D.Core.Models.Position,GameFramework2D.Core.Models.Position)">
+            <summary>
+            Subtracts one position from another
+            </summary>
+            <param name="left">First position</param>
+            <param name="right">Second position</param>
+            <returns>Difference between the two positions</returns>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.Position.op_Equality(GameFramework2D.Core.Models.Position,GameFramework2D.Core.Models.Position)">
+            <summary>
+            Checks if two positions are equal
+            </summary>
+            <param name="left">First position</param>
+            <param name="right">Second position</param>
+            <returns>True if positions are equal</returns>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.Position.op_Inequality(GameFramework2D.Core.Models.Position,GameFramework2D.Core.Models.Position)">
+            <summary>
+            Checks if two positions are not equal
+            </summary>
+            <param name="left">First position</param>
+            <param name="right">Second position</param>
+            <returns>True if positions are not equal</returns>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.Position.DistanceTo(GameFramework2D.Core.Models.Position)">
+            <summary>
+            Calculates the Manhattan distance between two positions
+            </summary>
+            <param name="other">Other position</param>
+            <returns>Manhattan distance</returns>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.Position.ToString">
+            <summary>
+            Returns string representation of the position
+            </summary>
+            <returns>String representation</returns>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.Position.Equals(System.Object)">
+            <summary>
+            Determines whether the specified object is equal to the current object
+            </summary>
+            <param name="obj">Object to compare</param>
+            <returns>True if objects are equal</returns>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.Position.GetHashCode">
+            <summary>
+            Returns the hash code for this instance
+            </summary>
+            <returns>Hash code</returns>
+        </member>
+        <member name="T:GameFramework2D.Core.Models.World">
+            <summary>
+            Repræsenterer spilverdenen der indeholder skabninger og objekter
+            Implementerer Observer mønster til at overvåge skabnings events
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Models.World.MaxX">
+            <summary>
+            Maksimum X koordinat for verdenen
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Models.World.MaxY">
+            <summary>
+            Maksimum Y koordinat for verdenen
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Models.World.Creatures">
+            <summary>
+            Henter listen af skabninger i verdenen
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Models.World.WorldObjects">
+            <summary>
+            Henter listen af verdensobjekter
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Models.World.LivingCreatureCount">
+            <summary>
+            Henter antallet af levende skabninger
+            </summary>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.World.#ctor(System.Int32,System.Int32)">
+            <summary>
+            Initialiserer en ny instans af World klassen
+            </summary>
+            <param name="maxX">Maksimum X koordinat</param>
+            <param name="maxY">Maksimum Y koordinat</param>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.World.AddCreature(GameFramework2D.Core.Interfaces.ICreature)">
+            <summary>
+            Adds a creature to the world
+            </summary>
+            <param name="creature">Creature to add</param>
+            <returns>True if successfully added</returns>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.World.RemoveCreature(GameFramework2D.Core.Interfaces.ICreature)">
+            <summary>
+            Removes a creature from the world
+            </summary>
+            <param name="creature">Creature to remove</param>
+            <returns>True if successfully removed</returns>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.World.AddWorldObject(GameFramework2D.Core.Models.WorldObject)">
+            <summary>
+            Adds a world object
+            </summary>
+            <param name="worldObject">Object to add</param>
+            <returns>True if successfully added</returns>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.World.RemoveWorldObject(GameFramework2D.Core.Models.WorldObject)">
+            <summary>
+            Removes a world object
+            </summary>
+            <param name="worldObject">Object to remove</param>
+            <returns>True if successfully removed</returns>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.World.GetCreaturesAt(System.Int32,System.Int32)">
+            <summary>
+            Gets creatures at a specific position
+            </summary>
+            <param name="x">X coordinate</param>
+            <param name="y">Y coordinate</param>
+            <returns>List of creatures at the position</returns>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.World.GetWorldObjectsAt(System.Int32,System.Int32)">
+            <summary>
+            Gets world objects at a specific position
+            </summary>
+            <param name="x">X coordinate</param>
+            <param name="y">Y coordinate</param>
+            <returns>List of objects at the position</returns>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.World.GetLootableObjectsAt(System.Int32,System.Int32)">
+            <summary>
+            Gets lootable objects at a specific position
+            </summary>
+            <param name="x">X coordinate</param>
+            <param name="y">Y coordinate</param>
+            <returns>List of lootable objects</returns>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.World.IsValidPosition(System.Int32,System.Int32)">
+            <summary>
+            Checks if a position is valid within the world bounds
+            </summary>
+            <param name="x">X coordinate</param>
+            <param name="y">Y coordinate</param>
+            <returns>True if position is valid</returns>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.World.RemoveDeadCreatures">
+            <summary>
+            Removes all dead creatures from the world
+            </summary>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.World.RemoveLootedObjects">
+            <summary>
+            Removes all removable objects that have been looted
+            </summary>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.World.GetCreaturesInRange(System.Int32,System.Int32,System.Int32)">
+            <summary>
+            Gets all creatures within a certain range of a position
+            </summary>
+            <param name="x">Center X coordinate</param>
+            <param name="y">Center Y coordinate</param>
+            <param name="range">Range to search</param>
+            <returns>Creatures within range</returns>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.World.HasObstacleAt(System.Int32,System.Int32)">
+            <summary>
+            Checks if there's an obstacle at the given position
+            </summary>
+            <param name="x">X coordinate</param>
+            <param name="y">Y coordinate</param>
+            <returns>True if there's an obstacle</returns>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.World.ToString">
+            <summary>
+            Returns string representation of the world
+            </summary>
+            <returns>String representation</returns>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.World.GetWorldStats">
+            <summary>
+            Gets world statistics
+            </summary>
+            <returns>World statistics string</returns>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.World.OnCreatureHit(GameFramework2D.Core.Interfaces.ICreature,System.Int32)">
+            <summary>
+            Called when a creature is hit (Observer pattern)
+            </summary>
+            <param name="creature">Creature that was hit</param>
+            <param name="damage">Damage taken</param>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.World.OnCreatureDeath(GameFramework2D.Core.Interfaces.ICreature)">
+            <summary>
+            Called when a creature dies (Observer pattern)
+            </summary>
+            <param name="creature">Creature that died</param>
+        </member>
+        <member name="T:GameFramework2D.Core.Models.WorldObject">
+            <summary>
+            Base class for all objects that exist in the game world
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Models.WorldObject.Id">
+            <summary>
+            Unique identifier for the world object
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Models.WorldObject.Position">
+            <summary>
+            Position of the object in the world
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Models.WorldObject.Name">
+            <summary>
+            Name of the world object
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Models.WorldObject.IsRemovable">
+            <summary>
+            Indicates whether this object can be removed from the world
+            </summary>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.WorldObject.#ctor(System.String,System.Int32,System.Int32,System.Boolean)">
+            <summary>
+            Initializes a new instance of the WorldObject class
+            </summary>
+            <param name="name">Name of the object</param>
+            <param name="x">X coordinate</param>
+            <param name="y">Y coordinate</param>
+            <param name="isRemovable">Whether the object can be removed</param>
+        </member>
+        <member name="M:GameFramework2D.Core.Models.WorldObject.ToString">
+            <summary>
+            Returns string representation of the world object
+            </summary>
+            <returns>String representation</returns>
+        </member>
+        <member name="T:GameFramework2D.Core.Patterns.MeleeAttackStrategy">
+            <summary>
+            Melee attack strategy - bonus damage at close range
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Patterns.MeleeAttackStrategy.Name">
+            <summary>
+            Gets the name of the strategy
+            </summary>
+        </member>
+        <member name="M:GameFramework2D.Core.Patterns.MeleeAttackStrategy.Execute(System.Int32,System.Int32)">
+            <summary>
+            Executes melee attack with close-range bonus
+            </summary>
+            <param name="attackPower">Base attack power</param>
+            <param name="distance">Distance to target</param>
+            <returns>Modified attack power</returns>
+        </member>
+        <member name="T:GameFramework2D.Core.Patterns.RangedAttackStrategy">
+            <summary>
+            Ranged attack strategy - consistent damage at range
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Patterns.RangedAttackStrategy.Name">
+            <summary>
+            Gets the name of the strategy
+            </summary>
+        </member>
+        <member name="M:GameFramework2D.Core.Patterns.RangedAttackStrategy.Execute(System.Int32,System.Int32)">
+            <summary>
+            Executes ranged attack with consistent damage
+            </summary>
+            <param name="attackPower">Base attack power</param>
+            <param name="distance">Distance to target</param>
+            <returns>Modified attack power</returns>
+        </member>
+        <member name="T:GameFramework2D.Core.Patterns.MagicAttackStrategy">
+            <summary>
+            Magic attack strategy - ignores some defenses
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Patterns.MagicAttackStrategy.Name">
+            <summary>
+            Gets the name of the strategy
+            </summary>
+        </member>
+        <member name="M:GameFramework2D.Core.Patterns.MagicAttackStrategy.Execute(System.Int32,System.Int32)">
+            <summary>
+            Executes magic attack with consistent power
+            </summary>
+            <param name="attackPower">Base attack power</param>
+            <param name="distance">Distance to target</param>
+            <returns>Modified attack power</returns>
+        </member>
+        <member name="T:GameFramework2D.Core.Patterns.CompositeDefenceItem">
+            <summary>
+            Composite defense item that combines multiple defense items (Composite Pattern)
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Patterns.CompositeDefenceItem.Components">
+            <summary>
+            Gets the list of component defense items
+            </summary>
+        </member>
+        <member name="M:GameFramework2D.Core.Patterns.CompositeDefenceItem.#ctor(System.String,System.Int32,System.Int32)">
+            <summary>
+            Initializes a new instance of the CompositeDefenceItem class
+            </summary>
+            <param name="name">Name of the composite item</param>
+            <param name="x">X coordinate</param>
+            <param name="y">Y coordinate</param>
+        </member>
+        <member name="M:GameFramework2D.Core.Patterns.CompositeDefenceItem.AddComponent(GameFramework2D.Core.Models.DefenceItem)">
+            <summary>
+            Adds a defense item to the composite
+            </summary>
+            <param name="item">Defense item to add</param>
+        </member>
+        <member name="M:GameFramework2D.Core.Patterns.CompositeDefenceItem.RemoveComponent(GameFramework2D.Core.Models.DefenceItem)">
+            <summary>
+            Removes a defense item from the composite
+            </summary>
+            <param name="item">Defense item to remove</param>
+            <returns>True if item was removed</returns>
+        </member>
+        <member name="M:GameFramework2D.Core.Patterns.CompositeDefenceItem.ClearComponents">
+            <summary>
+            Clears all components from the composite
+            </summary>
+        </member>
+        <member name="M:GameFramework2D.Core.Patterns.CompositeDefenceItem.Defend(System.Int32)">
+            <summary>
+            Calculates total defense from all components
+            </summary>
+            <param name="incomingDamage">Incoming damage</param>
+            <returns>Total defense reduction</returns>
+        </member>
+        <member name="M:GameFramework2D.Core.Patterns.CompositeDefenceItem.UpdateCompositeStats">
+            <summary>
+            Updates the composite's stats based on components
+            </summary>
+        </member>
+        <member name="M:GameFramework2D.Core.Patterns.CompositeDefenceItem.Repair">
+            <summary>
+            Repairs all components in the composite
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Patterns.CompositeDefenceItem.ActiveComponentCount">
+            <summary>
+            Gets the number of active (non-broken) components
+            </summary>
+        </member>
+        <member name="M:GameFramework2D.Core.Patterns.CompositeDefenceItem.Clone">
+            <summary>
+            Creates a copy of this composite defense item
+            </summary>
+            <returns>A new CompositeDefenceItem with copied components</returns>
+        </member>
+        <member name="M:GameFramework2D.Core.Patterns.CompositeDefenceItem.ToString">
+            <summary>
+            Returns string representation including component count
+            </summary>
+            <returns>String representation</returns>
+        </member>
+        <member name="T:GameFramework2D.Core.Patterns.BasicGameObjectFactory">
+            <summary>
+            Concrete factory for creating basic game objects
+            </summary>
+        </member>
+        <member name="M:GameFramework2D.Core.Patterns.BasicGameObjectFactory.CreateAttackItem(System.String,System.Int32,System.Int32)">
+            <summary>
+            Creates an attack item based on type
+            </summary>
+            <param name="type">Type of attack item (sword, bow, staff, axe)</param>
+            <param name="x">X coordinate</param>
+            <param name="y">Y coordinate</param>
+            <returns>Created attack item</returns>
+        </member>
+        <member name="M:GameFramework2D.Core.Patterns.BasicGameObjectFactory.CreateDefenseItem(System.String,System.Int32,System.Int32)">
+            <summary>
+            Creates a defense item based on type
+            </summary>
+            <param name="type">Type of defense item (shield, armor, helmet, boots)</param>
+            <param name="x">X coordinate</param>
+            <param name="y">Y coordinate</param>
+            <returns>Created defense item</returns>
+        </member>
+        <member name="M:GameFramework2D.Core.Patterns.BasicGameObjectFactory.CreateCreature(System.String,System.String,System.Int32,System.Int32)">
+            <summary>
+            Creates a creature based on type
+            </summary>
+            <param name="type">Type of creature (warrior, archer, mage)</param>
+            <param name="name">Name of the creature</param>
+            <param name="x">X coordinate</param>
+            <param name="y">Y coordinate</param>
+            <returns>Created creature</returns>
+        </member>
+        <member name="T:GameFramework2D.Core.Patterns.MagicalGameObjectFactory">
+            <summary>
+            Factory for creating advanced/magical game objects
+            </summary>
+        </member>
+        <member name="M:GameFramework2D.Core.Patterns.MagicalGameObjectFactory.CreateAttackItem(System.String,System.Int32,System.Int32)">
+            <summary>
+            Creates a magical attack item
+            </summary>
+            <param name="type">Type of magical attack item</param>
+            <param name="x">X coordinate</param>
+            <param name="y">Y coordinate</param>
+            <returns>Created magical attack item</returns>
+        </member>
+        <member name="M:GameFramework2D.Core.Patterns.MagicalGameObjectFactory.CreateDefenseItem(System.String,System.Int32,System.Int32)">
+            <summary>
+            Creates a magical defense item
+            </summary>
+            <param name="type">Type of magical defense item</param>
+            <param name="x">X coordinate</param>
+            <param name="y">Y coordinate</param>
+            <returns>Created magical defense item</returns>
+        </member>
+        <member name="M:GameFramework2D.Core.Patterns.MagicalGameObjectFactory.CreateCreature(System.String,System.String,System.Int32,System.Int32)">
+            <summary>
+            Creates a magical creature
+            </summary>
+            <param name="type">Type of magical creature</param>
+            <param name="name">Name of the creature</param>
+            <param name="x">X coordinate</param>
+            <param name="y">Y coordinate</param>
+            <returns>Created magical creature</returns>
+        </member>
+        <member name="T:GameFramework2D.Core.Patterns.EnchantedDefenceDecorator">
+            <summary>
+            Enchanted defense item that provides magical protection
+            </summary>
+        </member>
+        <member name="M:GameFramework2D.Core.Patterns.EnchantedDefenceDecorator.#ctor(GameFramework2D.Core.Models.DefenceItem,System.Int32)">
+            <summary>
+            Initializes a new instance of the EnchantedDefenceDecorator class
+            </summary>
+            <param name="defenceItem">Base defense item</param>
+            <param name="magicalBonus">Additional magical defense</param>
+        </member>
+        <member name="M:GameFramework2D.Core.Patterns.EnchantedDefenceDecorator.GetAdditionalDefense(System.Int32)">
+            <summary>
+            Gets additional magical defense
+            </summary>
+            <param name="incomingDamage">Incoming damage</param>
+            <returns>Magical defense bonus</returns>
+        </member>
+        <member name="T:GameFramework2D.Core.Patterns.ReinforcedDefenceDecorator">
+            <summary>
+            Reinforced defense item with extra durability and protection
+            </summary>
+        </member>
+        <member name="M:GameFramework2D.Core.Patterns.ReinforcedDefenceDecorator.#ctor(GameFramework2D.Core.Models.DefenceItem,System.Double)">
+            <summary>
+            Initializes a new instance of the ReinforcedDefenceDecorator class
+            </summary>
+            <param name="defenceItem">Base defense item</param>
+            <param name="reinforcementMultiplier">Defense multiplier</param>
+        </member>
+        <member name="M:GameFramework2D.Core.Patterns.ReinforcedDefenceDecorator.GetAdditionalDefense(System.Int32)">
+            <summary>
+            Gets additional reinforcement defense
+            </summary>
+            <param name="incomingDamage">Incoming damage</param>
+            <returns>Reinforcement defense bonus</returns>
+        </member>
+        <member name="T:GameFramework2D.Core.Patterns.CursedDefenceDecorator">
+            <summary>
+            Cursed defense item that weakens protection
+            </summary>
+        </member>
+        <member name="M:GameFramework2D.Core.Patterns.CursedDefenceDecorator.#ctor(GameFramework2D.Core.Models.DefenceItem,System.Int32)">
+            <summary>
+            Initializes a new instance of the CursedDefenceDecorator class
+            </summary>
+            <param name="defenceItem">Base defense item</param>
+            <param name="cursePenalty">Defense penalty (negative value)</param>
+        </member>
+        <member name="M:GameFramework2D.Core.Patterns.CursedDefenceDecorator.GetAdditionalDefense(System.Int32)">
+            <summary>
+            Gets the curse penalty (negative defense)
+            </summary>
+            <param name="incomingDamage">Incoming damage</param>
+            <returns>Curse penalty (negative)</returns>
+        </member>
+        <member name="T:GameFramework2D.Core.Patterns.DefenceItemDecorator">
+            <summary>
+            Abstract decorator for defense items (Decorator Pattern)
+            </summary>
+        </member>
+        <member name="P:GameFramework2D.Core.Patterns.DefenceItemDecorator.WrappedItem">
+            <summary>
+            The wrapped defense item
+            </summary>
+        </member>
+        <member name="M:GameFramework2D.Core.Patterns.DefenceItemDecorator.#ctor(GameFramework2D.Core.Models.DefenceItem)">
+            <summary>
+            Initializes a new instance of the DefenceItemDecorator class
+            </summary>
+            <param name="defenceItem">Defense item to wrap</param>
+        </member>
+        <member name="M:GameFramework2D.Core.Patterns.DefenceItemDecorator.Defend(System.Int32)">
+            <summary>
+            Calculates enhanced defense
+            </summary>
+            <param name="incomingDamage">Incoming damage</param>
+            <returns>Damage reduction</returns>
+        </member>
+        <member name="M:GameFramework2D.Core.Patterns.DefenceItemDecorator.GetAdditionalDefense(System.Int32)">
+            <summary>
+            Gets the additional defense provided by this decorator
+            </summary>
+            <param name="incomingDamage">Incoming damage</param>
+            <returns>Additional defense value</returns>
+        </member>
+        <member name="T:GameFramework2D.Core.Patterns.GameObjectFactory">
+            <summary>
+            Abstract factory for creating game objects (Factory Pattern)
+            </summary>
+        </member>
+        <member name="M:GameFramework2D.Core.Patterns.GameObjectFactory.CreateAttackItem(System.String,System.Int32,System.Int32)">
+            <summary>
+            Creates an attack item
+            </summary>
+            <param name="type">Type of attack item</param>
+            <param name="x">X coordinate</param>
+            <param name="y">Y coordinate</param>
+            <returns>Created attack item</returns>
+        </member>
+        <member name="M:GameFramework2D.Core.Patterns.GameObjectFactory.CreateDefenseItem(System.String,System.Int32,System.Int32)">
+            <summary>
+            Creates a defense item
+            </summary>
+            <param name="type">Type of defense item</param>
+            <param name="x">X coordinate</param>
+            <param name="y">Y coordinate</param>
+            <returns>Created defense item</returns>
+        </member>
+        <member name="M:GameFramework2D.Core.Patterns.GameObjectFactory.CreateCreature(System.String,System.String,System.Int32,System.Int32)">
+            <summary>
+            Creates a creature
+            </summary>
+            <param name="type">Type of creature</param>
+            <param name="name">Name of the creature</param>
+            <param name="x">X coordinate</param>
+            <param name="y">Y coordinate</param>
+            <returns>Created creature</returns>
+        </member>
+        <member name="T:GameFramework2D.Core.Patterns.IAttackStrategy">
+            <summary>
+            Strategy interface for different attack strategies
+            </summary>
+        </member>
+        <member name="M:GameFramework2D.Core.Patterns.IAttackStrategy.Execute(System.Int32,System.Int32)">
+            <summary>
+            Executes the attack strategy
+            </summary>
+            <param name="attackPower">Base attack power</param>
+            <param name="distance">Distance to target</param>
+            <returns>Modified attack power</returns>
+        </member>
+        <member name="P:GameFramework2D.Core.Patterns.IAttackStrategy.Name">
+            <summary>
+            Gets the name of the strategy
+            </summary>
+        </member>
+    </members>
+</doc>

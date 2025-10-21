@@ -3,8 +3,8 @@ using GameFramework2D.Core.Interfaces;
 namespace GameFramework2D.Core.Models
 {
     /// <summary>
-    /// Abstract base class for all creatures in the game world (Template Pattern)
-    /// Implements Observer pattern for hit notifications
+    /// Abstrakt basisklasse for alle skabninger i spilverdenen (Template Pattern)
+    /// Implementerer Observer mønster for træffe notifikationer
     /// </summary>
     public abstract class Creature : ICreature
     {
@@ -12,22 +12,22 @@ namespace GameFramework2D.Core.Models
         private int _hitPoints;
 
         /// <summary>
-        /// Gets or sets the X coordinate position
+        /// Henter eller sætter X koordinat positionen
         /// </summary>
         public int X { get; set; }
         
         /// <summary>
-        /// Gets or sets the Y coordinate position
+        /// Henter eller sætter Y koordinat positionen
         /// </summary>
         public int Y { get; set; }
         
         /// <summary>
-        /// Gets the creature's name
+        /// Henter skabningens navn
         /// </summary>
         public string Name { get; protected set; }
         
         /// <summary>
-        /// Gets or sets the current hit points
+        /// Henter eller sætter nuværende livspunkter
         /// </summary>
         public int HitPoints 
         { 
@@ -36,12 +36,12 @@ namespace GameFramework2D.Core.Models
         }
         
         /// <summary>
-        /// Gets the maximum hit points
+        /// Henter maksimum livspunkter
         /// </summary>
         public int MaxHitPoints { get; protected set; }
         
         /// <summary>
-        /// Gets a value indicating whether the creature is dead
+        /// Henter en værdi der indikerer om skabningen er død
         /// </summary>
         public bool IsDead => HitPoints <= 0;
         

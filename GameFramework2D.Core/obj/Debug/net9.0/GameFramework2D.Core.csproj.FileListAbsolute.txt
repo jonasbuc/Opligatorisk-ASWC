@@ -9,3 +9,5 @@ C:\Users\jonas\Opligatorisk ASWC\GameFramework2D.Core\obj\Debug\net9.0\GameFrame
 C:\Users\jonas\Opligatorisk ASWC\GameFramework2D.Core\obj\Debug\net9.0\refint\GameFramework2D.Core.dll
 C:\Users\jonas\Opligatorisk ASWC\GameFramework2D.Core\obj\Debug\net9.0\GameFramework2D.Core.pdb
 C:\Users\jonas\Opligatorisk ASWC\GameFramework2D.Core\obj\Debug\net9.0\ref\GameFramework2D.Core.dll
+C:\Users\jonas\Opligatorisk ASWC\GameFramework2D.Core\bin\Debug\net9.0\GameFramework2D.Core.xml
+C:\Users\jonas\Opligatorisk ASWC\GameFramework2D.Core\obj\Debug\net9.0\GameFramework2D.Core.sourcelink.json

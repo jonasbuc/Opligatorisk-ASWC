@@ -1,85 +1,85 @@
 namespace GameFramework2D.Core.Configuration
 {
     /// <summary>
-    /// Represents the game configuration loaded from XML
+    /// Repræsenterer spil konfigurationen indlæst fra XML
     /// </summary>
     public class GameConfiguration
     {
         /// <summary>
-        /// World configuration
+        /// Verdens konfiguration
         /// </summary>
         public WorldConfig World { get; set; } = new();
         
         /// <summary>
-        /// Game level configuration
+        /// Spil niveau konfiguration
         /// </summary>
         public GameLevel GameLevel { get; set; } = GameLevel.Normal;
         
         /// <summary>
-        /// Logging configuration
+        /// Logging konfiguration
         /// </summary>
         public LoggingConfig Logging { get; set; } = new();
     }
     
     /// <summary>
-    /// World configuration settings
+    /// Verdens konfigurationsindstillinger
     /// </summary>
     public class WorldConfig
     {
         /// <summary>
-        /// Maximum X coordinate of the world
+        /// Maksimum X koordinat for verdenen
         /// </summary>
         public int MaxX { get; set; } = 10;
         
         /// <summary>
-        /// Maximum Y coordinate of the world
+        /// Maksimum Y koordinat for verdenen
         /// </summary>
         public int MaxY { get; set; } = 10;
     }
     
     /// <summary>
-    /// Logging configuration settings
+    /// Logging konfigurationsindstillinger
     /// </summary>
     public class LoggingConfig
     {
         /// <summary>
-        /// Whether logging is enabled
+        /// Om logging er aktiveret
         /// </summary>
         public bool Enabled { get; set; } = true;
         
         /// <summary>
-        /// Minimum log level
+        /// Minimum log niveau
         /// </summary>
         public string LogLevel { get; set; } = "Info";
         
         /// <summary>
-        /// Whether to log to file
+        /// Om der skal logges til fil
         /// </summary>
         public bool LogToFile { get; set; } = false;
         
         /// <summary>
-        /// Log file path
+        /// Log fil sti
         /// </summary>
         public string LogFilePath { get; set; } = "game.log";
     }
     
     /// <summary>
-    /// Game difficulty levels
+    /// Spil sværhedsgrader
     /// </summary>
     public enum GameLevel
     {
         /// <summary>
-        /// Beginner level
+        /// Begynder niveau
         /// </summary>
         Beginner,
         
         /// <summary>
-        /// Normal level
+        /// Normal niveau
         /// </summary>
         Normal,
         
         /// <summary>
-        /// Expert level
+        /// Ekspert niveau
         /// </summary>
         Expert
     }

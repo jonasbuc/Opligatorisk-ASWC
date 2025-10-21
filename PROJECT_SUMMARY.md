@@ -1,128 +1,128 @@
-# GameFramework2D - Advanced Software Construction Mandatory Assignment
+# GameFramework2D - Obligatorisk Opgave i Avanceret Software Konstruktion
 
-## Project Overview
-This project implements a comprehensive 2D turn-based game framework in C# that demonstrates advanced software construction principles, design patterns, and best practices.
+## Projektoversigt
+Dette projekt implementerer et omfattende 2D turbaseret spil framework i C# der demonstrerer avancerede softwarekonstruktionsprincipper, designmønstre og bedste praksis.
 
-## ✅ Completed Requirements
+## ✅ Gennemførte Krav
 
-### Core Framework Features
-- **2D Game World**: Implemented `World` class with configurable dimensions
-- **Creatures**: Abstract `Creature` base class with concrete implementations (Warrior, Archer, Mage, Dragon, etc.)
-- **Items**: `AttackItem` and `DefenceItem` classes with durability and effects
-- **Combat System**: Turn-based combat with damage calculation and defense
+### Kernefunktioner i Framework
+- **2D Spilverden**: Implementeret `World` klasse med konfigurerbare dimensioner
+- **Skabninger**: Abstrakt `Creature` basisklasse med konkrete implementeringer (Kriger, Bueskytte, Magiker, Drage, osv.)
+- **Genstande**: `AttackItem` og `DefenceItem` klasser med holdbarhed og effekter
+- **Kampsystem**: Turbaseret kamp med skadeberegning og forsvar
 
-### Week 37 Requirements ✅
-- **XML Configuration**: `ConfigurationService` loads world size, game level, and logging settings from XML
-- **Singleton Logger**: `MyLogger` class with flexible TraceListener support for console and file logging
+### Uge 37 Krav ✅
+- **XML Konfiguration**: `ConfigurationService` indlæser verdenstørrelse, spilniveau og logging indstillinger fra XML
+- **Singleton Logger**: `MyLogger` klasse med fleksibel TraceListener support til konsol og fil logging
 
-### Week 36 Requirements ✅
-- **XML Documentation**: All classes documented with /// comments
-- **Generated Documentation**: Ready for doxygen documentation generation
+### Uge 36 Krav ✅
+- **XML Dokumentation**: Alle klasser dokumenteret med /// kommentarer
+- **Genereret Dokumentation**: Klar til doxygen dokumentationsgenerering
 
-### Week 43 Requirements - SOLID Principles ✅
-1. **Single Responsibility**: Each class has one clear purpose
-2. **Open/Closed**: Extensible through inheritance and composition
-3. **Liskov Substitution**: All derived classes can replace base classes
-4. **Interface Segregation**: Small, focused interfaces (IAttackable, IHittable, ILootable)
-5. **Dependency Inversion**: Depends on abstractions, not concretions
+### Uge 43 Krav - SOLID Principper ✅
+1. **Single Responsibility**: Hver klasse har ét klart formål
+2. **Open/Closed**: Udvidelig gennem arv og komposition
+3. **Liskov Substitution**: Alle afledte klasser kan erstatte basisklasser
+4. **Interface Segregation**: Små, fokuserede interfaces (IAttackable, IHittable, ILootable)
+5. **Dependency Inversion**: Afhænger af abstraktioner, ikke konkretioner
 
-### Design Patterns ✅
-1. **Singleton**: `MyLogger` class
-2. **Template Method**: `Creature` base class with customizable attack behavior
-3. **Observer**: Creature event notifications for hits and deaths
-4. **Strategy**: `IAttackStrategy` with MeleeAttackStrategy, RangedAttackStrategy, MagicAttackStrategy
-5. **Decorator**: `DefenceItemDecorator` with EnchantedDefenceDecorator, ReinforcedDefenceDecorator, CursedDefenceDecorator
-6. **Composite**: `CompositeDefenceItem` for combining multiple defense items
-7. **Factory**: `GameObjectFactory` with BasicGameObjectFactory and MagicalGameObjectFactory
+### Designmønstre ✅
+1. **Singleton**: `MyLogger` klasse
+2. **Template Method**: `Creature` basisklasse med tilpasselig angrebsadfærd
+3. **Observer**: Skabning event notifikationer for træfere og dødsfald
+4. **Strategy**: `IAttackStrategy` med MeleeAttackStrategy, RangedAttackStrategy, MagicAttackStrategy
+5. **Decorator**: `DefenceItemDecorator` med EnchantedDefenceDecorator, ReinforcedDefenceDecorator, CursedDefenceDecorator
+6. **Composite**: `CompositeDefenceItem` til at kombinere flere forsvarsgenstande
+7. **Factory**: `GameObjectFactory` med BasicGameObjectFactory og MagicalGameObjectFactory
 
-### Week 41 Requirements ✅
-- **Operator Overloading**: `Position` struct with +, -, ==, != operators and distance calculations
+### Uge 41 Krav ✅
+- **Operator Overloading**: `Position` struct med +, -, ==, != operatorer og afstandsberegninger
 
-### Week 45 Requirements ✅
-- **NuGet Package**: Created GameFramework2D.Core.1.0.0.nupkg with proper metadata
+### Uge 45 Krav ✅
+- **NuGet Pakke**: Oprettet GameFramework2D.Core.1.0.0.nupkg med korrekt metadata
 
-## Project Structure
+## Projektstruktur
 ```
 GameFramework2D.Core/
-├── Configuration/          # XML configuration system
-├── Interfaces/            # Core interfaces (IAttackable, IHittable, etc.)
-├── Logging/              # Singleton logger with TraceListener support
-├── Models/               # Core game entities (World, Creature, Items)
-├── Patterns/             # Design pattern implementations
-└── README.md             # Package documentation
+├── Configuration/          # XML konfigurationssystem
+├── Interfaces/            # Kerne interfaces (IAttackable, IHittable, osv.)
+├── Logging/              # Singleton logger med TraceListener support
+├── Models/               # Kerne spil entiteter (World, Creature, Items)
+├── Patterns/             # Designmønster implementeringer
+└── README.md             # Pakke dokumentation
 
 GameFramework2D.ConsoleDemo/
-└── Program.cs            # Comprehensive demonstration application
+└── Program.cs            # Omfattende demonstrations applikation
 ```
 
-## Key Technical Features
+## Vigtige Tekniske Funktioner
 
-### Advanced C# Features Used
-- **Generics**: Type-safe collections and interfaces
-- **Events & Delegates**: Observer pattern implementation
-- **Properties**: Clean data access with validation
-- **Nullable Reference Types**: Enhanced type safety
-- **LINQ**: Efficient data querying
-- **File I/O**: XML configuration and logging
-- **Exception Handling**: Robust error management
+### Brugte Avancerede C# Funktioner
+- **Generics**: Type-sikre samlinger og interfaces
+- **Events & Delegates**: Observer mønster implementering
+- **Properties**: Ren dataadgang med validering
+- **Nullable Reference Types**: Forbedret type sikkerhed
+- **LINQ**: Effektiv data forespørgsel
+- **File I/O**: XML konfiguration og logging
+- **Exception Handling**: Robust fejlhåndtering
 
-### Framework Flexibility
-- **Configurable**: World size, game difficulty, logging levels
-- **Extensible**: Easy to add new creature types, items, and strategies
-- **Testable**: Dependency injection ready, interface-based design
-- **Loggable**: Comprehensive logging throughout the framework
+### Framework Fleksibilitet
+- **Konfigurerbar**: Verdenstørrelse, spilvanskelighed, logging niveauer
+- **Udvidelig**: Let at tilføje nye skabningstyper, genstande og strategier
+- **Testbar**: Dependency injection klar, interface-baseret design
+- **Loggbar**: Omfattende logging gennem hele framework'et
 
-## Demonstration Features
-The console application demonstrates:
-- World creation and configuration loading
-- Creature creation using Factory pattern
-- Item looting and equipment
-- Combat system with strategy patterns
-- Decorator pattern for enhanced items
-- Composite pattern for armor sets
+## Demonstrationsfunktioner
+Konsol applikationen demonstrerer:
+- Verdens oprettelse og konfigurations indlæsning
+- Skabnings oprettelse med Factory mønster
+- Genstand plyndring og udstyr
+- Kampsystem med strategimønstre
+- Decorator mønster til forbedrede genstande
+- Composite mønster til rustningssæt
 - Position operator overloading
-- Observer pattern notifications
+- Observer mønster notifikationer
 
-## Files Created
-- **15+ C# classes** implementing the framework
-- **Console demo application** showing all features
-- **XML configuration** with default settings
-- **NuGet package** ready for distribution
-- **Comprehensive documentation** with XML comments
+## Oprettede Filer
+- **15+ C# klasser** der implementerer framework'et
+- **Konsol demo applikation** der viser alle funktioner
+- **XML konfiguration** med standardindstillinger
+- **NuGet pakke** klar til distribution
+- **Omfattende dokumentation** med XML kommentarer
 
-## Advanced Features Beyond Requirements
-- **Durability System**: Items break with use
-- **Mana System**: Magic users have resource management
-- **Position System**: Mathematical operations on coordinates
-- **Event System**: Observer notifications for game events
-- **Strategy Switching**: Runtime behavior modification
-- **Composite Armor**: Complex equipment combinations
+## Avancerede Funktioner Udover Krav
+- **Holdbarhedssystem**: Genstande går i stykker ved brug
+- **Mana System**: Magi brugere har ressourcehåndtering
+- **Positionssystem**: Matematiske operationer på koordinater
+- **Event System**: Observer notifikationer for spil events
+- **Strategi Skift**: Runtime adfærdsmodifikation
+- **Sammensatte Rustninger**: Komplekse udstyrskombinationer
 
-## Framework Usage Example
+## Framework Brug Eksempel
 ```csharp
-// Load configuration
+// Indlæs konfiguration
 var config = new ConfigurationService().LoadConfiguration();
 
-// Create world
+// Opret verden
 var world = new World(config.World.MaxX, config.World.MaxY);
 
-// Create creatures
+// Opret skabninger
 var factory = new BasicGameObjectFactory();
-var warrior = factory.CreateCreature("warrior", "Hero", 5, 5);
+var warrior = factory.CreateCreature("warrior", "Helt", 5, 5);
 
-// Add enhanced equipment
+// Tilføj forbedret udstyr
 var enchantedSword = new EnchantedDefenceDecorator(
     factory.CreateDefenseItem("sword", 0, 0), 5);
 
-// Combat with strategy
+// Kamp med strategi
 warrior.AttackStrategy = new MeleeAttackStrategy();
 int damage = warrior.Attack(enemy);
 ```
 
 ## Deployment
-- **NuGet Package**: GameFramework2D.Core.1.0.0.nupkg
-- **Symbols Package**: GameFramework2D.Core.1.0.0.snupkg
-- **Documentation**: Embedded XML documentation
-- **Demo Application**: Fully functional console demonstration
+- **NuGet Pakke**: GameFramework2D.Core.1.0.0.nupkg
+- **Symbols Pakke**: GameFramework2D.Core.1.0.0.snupkg
+- **Dokumentation**: Indlejret XML dokumentation
+- **Demo Applikation**: Fuldt funktionel konsol demonstration
 
-This framework successfully demonstrates mastery of advanced software construction principles including design patterns, SOLID principles, modern C# features, and professional development practices.
+Dette framework demonstrerer succesfuldt beherskelse af avancerede softwarekonstruktionsprincipper inklusive designmønstre, SOLID principper, moderne C# funktioner og professionel udviklingspraksis.

@@ -16,3 +16,5 @@ C:\Users\jonas\Opligatorisk ASWC\GameFramework2D.ConsoleDemo\obj\Debug\net9.0\re
 C:\Users\jonas\Opligatorisk ASWC\GameFramework2D.ConsoleDemo\obj\Debug\net9.0\GameFramework2D.ConsoleDemo.pdb
 C:\Users\jonas\Opligatorisk ASWC\GameFramework2D.ConsoleDemo\obj\Debug\net9.0\GameFramework2D.ConsoleDemo.genruntimeconfig.cache
 C:\Users\jonas\Opligatorisk ASWC\GameFramework2D.ConsoleDemo\obj\Debug\net9.0\ref\GameFramework2D.ConsoleDemo.dll
+C:\Users\jonas\Opligatorisk ASWC\GameFramework2D.ConsoleDemo\bin\Debug\net9.0\GameFramework2D.Core.xml
+C:\Users\jonas\Opligatorisk ASWC\GameFramework2D.ConsoleDemo\obj\Debug\net9.0\GameFramework2D.ConsoleDemo.sourcelink.json
