@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "GameFramework2D.ConsoleDemo/1.0.0": {
+        "dependencies": {
+          "GameFramework2D.Core": "1.0.0"
+        },
+        "runtime": {
+          "GameFramework2D.ConsoleDemo.dll": {}
+        }
+      },
+      "GameFramework2D.Core/1.0.0": {
+        "runtime": {
+          "GameFramework2D.Core.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "GameFramework2D.ConsoleDemo/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "GameFramework2D.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

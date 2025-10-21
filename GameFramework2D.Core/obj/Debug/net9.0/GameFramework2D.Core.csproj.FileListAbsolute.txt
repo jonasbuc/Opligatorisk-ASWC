@@ -1,0 +1,11 @@
+C:\Users\jonas\Opligatorisk ASWC\GameFramework2D.Core\obj\Debug\net9.0\GameFramework2D.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jonas\Opligatorisk ASWC\GameFramework2D.Core\obj\Debug\net9.0\GameFramework2D.Core.AssemblyInfoInputs.cache
+C:\Users\jonas\Opligatorisk ASWC\GameFramework2D.Core\obj\Debug\net9.0\GameFramework2D.Core.AssemblyInfo.cs
+C:\Users\jonas\Opligatorisk ASWC\GameFramework2D.Core\obj\Debug\net9.0\GameFramework2D.Core.csproj.CoreCompileInputs.cache
+C:\Users\jonas\Opligatorisk ASWC\GameFramework2D.Core\bin\Debug\net9.0\GameFramework2D.Core.deps.json
+C:\Users\jonas\Opligatorisk ASWC\GameFramework2D.Core\bin\Debug\net9.0\GameFramework2D.Core.dll
+C:\Users\jonas\Opligatorisk ASWC\GameFramework2D.Core\bin\Debug\net9.0\GameFramework2D.Core.pdb
+C:\Users\jonas\Opligatorisk ASWC\GameFramework2D.Core\obj\Debug\net9.0\GameFramework2D.Core.dll
+C:\Users\jonas\Opligatorisk ASWC\GameFramework2D.Core\obj\Debug\net9.0\refint\GameFramework2D.Core.dll
+C:\Users\jonas\Opligatorisk ASWC\GameFramework2D.Core\obj\Debug\net9.0\GameFramework2D.Core.pdb
+C:\Users\jonas\Opligatorisk ASWC\GameFramework2D.Core\obj\Debug\net9.0\ref\GameFramework2D.Core.dll

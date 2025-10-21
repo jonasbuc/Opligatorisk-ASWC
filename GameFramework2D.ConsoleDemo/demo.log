@@ -1,0 +1,6 @@
+Demo: 2025-10-21 10:18:16.827 INFO    [Demo] Demo application started
+World: 2025-10-21 10:18:16.967 INFO    [World] World created with dimensions 20x20
+World: 2025-10-21 10:18:16.971 INFO    [World] Creature Sir Lancelot added to world at (2, 3)
+World: 2025-10-21 10:18:16.972 INFO    [World] Creature Robin Hood added to world at (8, 5)
+World: 2025-10-21 10:18:16.972 INFO    [World] Creature Gandalf added to world at (15, 10)
+Demo: 2025-10-21 10:18:16.993 INFO    [Demo] Demo completed successfully

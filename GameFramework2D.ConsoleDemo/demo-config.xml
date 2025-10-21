@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <World>
+    <MaxX>20</MaxX>
+    <MaxY>20</MaxY>
+  </World>
+  <GameLevel>Normal</GameLevel>
+  <Logging>
+    <Enabled>true</Enabled>
+    <LogLevel>Info</LogLevel>
+    <LogToFile>true</LogToFile>
+    <LogFilePath>game.log</LogFilePath>
+  </Logging>
+</GameConfiguration>

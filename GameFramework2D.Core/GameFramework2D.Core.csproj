@@ -1,0 +1,34 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    
+    <!-- Package Information -->
+    <PackageId>GameFramework2D.Core</PackageId>
+    <PackageVersion>1.0.0</PackageVersion>
+    <Authors>Jonas</Authors>
+    <Company>ASWC</Company>
+    <Description>A flexible 2D turn-based game framework for C# applications. Supports creatures, combat, items, and various design patterns including Observer, Strategy, Decorator, Composite, and Factory patterns.</Description>
+    <PackageProjectUrl>https://github.com/jonas/GameFramework2D</PackageProjectUrl>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageTags>game;framework;2d;turn-based;combat;patterns;csharp</PackageTags>
+    <RepositoryUrl>https://github.com/jonas/GameFramework2D</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    
+    <!-- Documentation -->
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <DocumentationFile>bin\$(Configuration)\$(TargetFramework)\$(AssemblyName).xml</DocumentationFile>
+    
+    <!-- Package build settings -->
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="" />
+  </ItemGroup>
+
+</Project>
